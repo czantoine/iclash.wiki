@@ -1,4 +1,4 @@
-Welcome to the iclash wiki!
+Welcome to the iClash wiki!
 
 ** Règles du jeu : **
 
