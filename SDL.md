@@ -1,5 +1,13 @@
-SDL sur Windows : 
+# SDL sur Windows : 
+
+Vous pouvez suivre cette documentation :
 
 https://openclassrooms.com/courses/apprenez-a-programmer-en-c/installation-de-la-sdl
 
-SDL sur Mac
+# SDL sur Mac
+
+Vous pouvez suivre cette documentation : 
+
+[https://github.com/czantoine/iclash/blob/master/wikidoc/Doc%20instal%20SDL%20%20:%20SDL2%20OSx%20.pdf](SDL pour mac)
+
+Ici on s'intéresse juste au SDL.1 et pas au SDL.2 
