@@ -1,1 +1,10 @@
 Welcome to the iclash wiki!
+
+# Pour lancer le jeu : 
+
+Télécharger les dossiers : headers / images / sources. Installer aussi les SDL 1 (voir la documentation fourni)
+
+Vous pouvez aussi télécharger le ficher test.exe si vous êtes sous Windows. 
+
+ 
+
