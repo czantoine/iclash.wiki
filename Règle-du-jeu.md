@@ -1,12 +1,15 @@
-Welcome to the iClash wiki!
+# Règles du jeu :
 
-** Règles du jeu : **
+Le but : être le dernier survivant sur la carte. Aussi simple que ça en à l'air.  
 
-- Etre le dernier survivant sur la carte : 
+Les joueurs sont placés sur la carte, puis commence leur tour un par un. !
 
-Les joueurs sont placés sur la carte, puis commence leur tour un par un. 
+Chaque joueur se déplace de une casse, le joueur peut poser une bombe 
 
+![](https://github.com/czantoine/iclash/blob/master/wikidoc/2.png)
 
-Carte carré de taille X Début du tour le joueur possède des points entre 1 à 6 aléatoirement pour ce déplacer, si il va sur la case d'un autre joueur, l'autre joueur meurt. Si il est à coté d'un autre joueur il peut l'attaquer et il a 2/3 chance de gagner de faire mourir l'autre
+La bombe explose au bout de 3 tours sur en forme de croix 10 x 10. L'explosion n'affecte pas les autres bombes, et est stoppé par les murs. Si l'explosion touche un joueur alors il meurt et est illuminé  
 
-principe de PUBG avec une arène (carré ou rectangle) qui rétrécit à chaque tour de X - 1 . Quand on est "hors map", on est éliminé. On a le choix entre attaquer et se déplacer. Pas de barre de vie (oneshot). L'arène doit pouvoir accueillir au moins 26 ou 27 ia
+![](https://github.com/czantoine/iclash/blob/master/wikidoc/1.png)
+
+Les joueurs ont accès aux positions des autres joueurs et des bombes. Cela permettra de développer les ia (voir page sur les ia)
