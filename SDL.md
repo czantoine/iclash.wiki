@@ -4,7 +4,6 @@ Vous pouvez suivre cette documentation :
 
 https://openclassrooms.com/courses/apprenez-a-programmer-en-c/installation-de-la-sdl
 
-Vous pouvez ajouter les fichiers dans le document SDL que l'on fourni dans votre emplacement ou il y a les SDL, cela peut résoudre des éventuels erreurs 
 
 # SDL sur Mac
 
@@ -14,3 +13,5 @@ https://github.com/czantoine/iclash/blob/master/wikidoc/Doc%20instal%20SDL%20%20
 
 Ici on s'intéresse juste au SDL.1 et pas au SDL.2 
 
+
+Vous pouvez ajouter les fichiers dans le dossier fichiers SDL que l'on fourni dans votre projet, cela peut résoudre des éventuels erreurs 
